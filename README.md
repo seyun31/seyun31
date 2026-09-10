@@ -1,7 +1,6 @@
 ## 😊 About me
 - Hi, My name is Lim Se Yun.
 - I am a student at Dankook University.
-<img src="https://render.gitanimals.org/farms/seyun31"/>
 
 
 ## 🎓 Career and Academic Experience
