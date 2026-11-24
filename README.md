@@ -63,12 +63,14 @@
 
 
 ## 🎖️Awards
+- 2026년 LG전자 기업협력 프로젝트 Best Practice 수상
 - 2026년 한국대학생IT경영학회 밋업데이 우수상
 - 2026년 주식회사 씨그로 리트머스 프로젝트 우수상
 - 2025년 구름톤 유니브 연합 해커톤 시즌톤 최우수상
   
 
 ## 🎯Activities
+- **KUSITMS 34rd,** Frontend Member | 2026.08 - 2026.12
 - **KUSITMS 33rd,** Frontend Member | 2026.02 - 2026.06
 - **UMC 9th,** Web Part Lead at Dankook University | 2025.09 - 2026.02
 - **Aegis,** Frontend Team Member, Campus Development Club | 2025.05 - Present
